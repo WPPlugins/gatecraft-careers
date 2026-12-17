@@ -1,0 +1,141 @@
+/* Gatecraft Careers admin. Tokens and components from the Gatecraft Business baseline, scoped so nothing leaks into wp-admin. */
+@font-face{font-family:"Inter";src:url("../fonts/inter-var.woff2") format("woff2");font-weight:100 900;font-display:swap;font-style:normal}
+
+.gccareers:not(#gccareers-x){
+	--bg:#f6f7f9;--surface:#fff;--line:#e2e8f0;--line-2:#eef2f7;--ink:#0f172a;--ink-2:#334155;--muted:#475569;--grey:#e2e8f0;
+	--brand:#0b0b0c;--brand-dark:#373737;--on-brand:#fff;--accent:#d40000;--green:#15803d;--green-dark:#166534;
+	--radius:14px;--radius-sm:10px;--radius-btn:10px;
+	font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.55;color:var(--ink);max-width:1200px
+}
+.gccareers:not(#gccareers-x) *{box-sizing:border-box}
+.gccareers:not(#gccareers-x) h1{font-size:26px;line-height:1.2;font-weight:800;letter-spacing:-.02em;margin:2px 0 0;padding:0;color:var(--ink)}
+.gccareers:not(#gccareers-x) .page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin:14px 0 20px}
+.gccareers:not(#gccareers-x) .page-head p{color:var(--muted);font-size:14px;margin:4px 0 0}
+.gccareers:not(#gccareers-x) .page-head .gc-product{font-size:13px;font-weight:700;color:var(--ink-2);margin:0}
+.gccareers:not(#gccareers-x) .ver-pill{display:inline-flex;align-items:center;gap:6px;margin-left:8px;padding:2px 10px;border-radius:999px;background:var(--surface);border:1.5px solid var(--brand);color:var(--brand);font-size:12px;line-height:1.4;white-space:nowrap;vertical-align:middle}
+.gccareers:not(#gccareers-x) .ver-k{color:var(--muted);font-weight:500}
+.gccareers:not(#gccareers-x) .ver-v{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+@media (max-width:700px){.gccareers:not(#gccareers-x) .ver-k{display:none}}
+.gccareers:not(#gccareers-x) .sysinfo{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 20px}
+.gccareers:not(#gccareers-x) .sysinfo dd{font-variant-numeric:tabular-nums}
+.gccareers:not(#gccareers-x) .page-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+.gccareers:not(#gccareers-x) .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--radius-btn);border:1px solid #cbd5e1;background:#fff;color:var(--ink);font:inherit;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background-color .15s,border-color .15s}
+.gccareers:not(#gccareers-x) .btn:hover{background:#f8fafc;color:var(--ink)}
+.gccareers:not(#gccareers-x) .btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px;box-shadow:none}
+.gccareers:not(#gccareers-x) .btn-sm{min-height:44px;padding:0 14px;font-size:13px}
+.gccareers:not(#gccareers-x) .btn-primary{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.gccareers:not(#gccareers-x) .btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:var(--on-brand)}
+.gccareers:not(#gccareers-x) .btn-save{background:var(--green);border-color:var(--green);color:#fff}
+.gccareers:not(#gccareers-x) .btn-save:hover{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
+.gccareers:not(#gccareers-x) .btn-cancel{background:var(--grey);border-color:var(--grey);color:var(--ink)}
+.gccareers:not(#gccareers-x) .btn-cancel:hover{background:#cbd5e1;border-color:#cbd5e1}
+
+.gccareers:not(#gccareers-x) .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;max-width:none;min-width:0;margin-top:0}
+.gccareers:not(#gccareers-x) .card-flush{padding:0;overflow:hidden}
+.gccareers:not(#gccareers-x) .empty{background:#fff;border:1px dashed #cbd5e1;border-radius:var(--radius);padding:36px;text-align:center;color:var(--muted)}
+.gccareers:not(#gccareers-x) .empty-title{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 6px}
+
+.gccareers:not(#gccareers-x) .field{display:flex;flex-direction:column;gap:6px;margin-bottom:18px;max-width:560px}
+.gccareers:not(#gccareers-x) .field > label{font-weight:600}
+.gccareers:not(#gccareers-x) .field input[type=email],.gccareers:not(#gccareers-x) .field input[type=text]{min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm);padding:0 12px;font:inherit}
+.gccareers:not(#gccareers-x) .field input:focus{outline:3px solid var(--brand);outline-offset:1px;box-shadow:none}
+.gccareers:not(#gccareers-x) .field.field-check label{display:flex;flex-direction:row;gap:10px;align-items:center;font-weight:600;min-height:44px}
+.gccareers:not(#gccareers-x) .help{font-size:12px;color:var(--muted);line-height:1.5;margin:0}
+.gccareers:not(#gccareers-x) .form-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:4px}
+
+.gccareers:not(#gccareers-x) .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gccareers:not(#gccareers-x) .table{width:100%;border-collapse:collapse}
+.gccareers:not(#gccareers-x) .table th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700;text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);background:#f8fafc;white-space:nowrap}
+.gccareers:not(#gccareers-x) .table td{padding:12px 14px;border-bottom:1px solid var(--line-2);font-size:14px;vertical-align:middle}
+.gccareers:not(#gccareers-x) .table tr:last-child td{border-bottom:0}
+.gccareers:not(#gccareers-x) .nowrap{white-space:nowrap}
+.gccareers:not(#gccareers-x) .pager{display:flex;gap:10px;margin-top:14px}
+
+.gccareers:not(#gccareers-x) .field input[type=date],.gccareers:not(#gccareers-x) .field input[type=number],.gccareers:not(#gccareers-x) .field select,.gccareers:not(#gccareers-x) .field textarea{min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm);padding:0 12px;font:inherit;max-width:100%}
+.gccareers:not(#gccareers-x) .field textarea{padding:10px 12px}
+.gccareers:not(#gccareers-x) .field select:focus,.gccareers:not(#gccareers-x) .field textarea:focus{outline:3px solid var(--brand);outline-offset:1px;box-shadow:none}
+.gccareers:not(#gccareers-x) .field label{display:flex;flex-direction:column;gap:6px;font-weight:600}
+.gccareers:not(#gccareers-x) fieldset.field{border:0;padding:0;margin:0 0 18px}
+.gccareers:not(#gccareers-x) fieldset.field legend{font-weight:600;padding:0;margin-bottom:6px}
+.gccareers:not(#gccareers-x) .field-row{display:flex;gap:10px;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .field-row > *{flex:1 1 120px;min-width:0}
+.gccareers:not(#gccareers-x) .field-row .q-label{flex:3 1 240px}
+.gccareers:not(#gccareers-x) .section-title{font-size:17px;font-weight:700;margin:0 0 12px}
+.gccareers:not(#gccareers-x) .form-section{border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:18px}
+.gccareers:not(#gccareers-x) .logo-pick{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .logo-pick img{max-height:56px;width:auto;border:1px solid var(--line);border-radius:var(--radius-sm);padding:4px;background:#fff}
+.gccareers:not(#gccareers-x) .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.gccareers:not(#gccareers-x) .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.gccareers:not(#gccareers-x) .stat-num{font-size:28px;font-weight:800;line-height:1.1;display:block}
+.gccareers:not(#gccareers-x) .stat-label{font-size:13px;color:var(--muted)}
+
+/* Editor boxes: WordPress draws the box, we style what is inside. */
+.gccareers-box.gccareers:not(#gccareers-x){font-size:13px}
+.gccareers-box.gccareers:not(#gccareers-x) .field{margin-bottom:14px}
+.gccareers-box.gccareers:not(#gccareers-x) .field select,.gccareers-box.gccareers:not(#gccareers-x) .field input{width:100%}
+.gccareers:not(#gccareers-x) .check-list{margin:8px 0 0;padding:0;list-style:none}
+.gccareers:not(#gccareers-x) .check-list label{display:flex;gap:8px;align-items:center;min-height:36px}
+.gccareers:not(#gccareers-x) .q-row{border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px;margin-bottom:10px;background:#fff}
+.gccareers:not(#gccareers-x) .q-row .field{max-width:none;margin-bottom:10px}
+.gccareers:not(#gccareers-x) .q-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .q-actions label{display:flex;gap:8px;align-items:center;min-height:44px;margin-right:auto}
+.gccareers:not(#gccareers-x) .q-row:not([data-type=choice]) .q-choices,.gccareers:not(#gccareers-x) .q-row:not([data-type=yesno]) .q-knockout{display:none}
+
+/* Trap field on public forms: out of sight for people, still in the form for bots. */
+.gccareers-trap{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}
+
+/* Applications: filters, inbox, board and one application. */
+.gccareers:not(#gccareers-x) .view-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.gccareers:not(#gccareers-x) .filters{margin-bottom:16px}
+.gccareers:not(#gccareers-x) .filters .field{margin-bottom:10px}
+.gccareers:not(#gccareers-x) .filter-actions{display:flex;gap:10px;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .bulk-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.gccareers:not(#gccareers-x) .bulk-bar select{min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm);max-width:100%}
+.gccareers:not(#gccareers-x) .table .check{width:44px}
+.gccareers:not(#gccareers-x) .table th a{color:var(--muted);text-decoration:none}
+.gccareers:not(#gccareers-x) .strong{font-weight:700;color:var(--ink)}
+.gccareers:not(#gccareers-x) .help{display:block}
+.gccareers:not(#gccareers-x) .is-stale td,.gccareers:not(#gccareers-x) .board-card.is-stale{background:#fff7ed}
+.gccareers:not(#gccareers-x) .chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--line-2);color:var(--ink-2);margin:4px 4px 0 0}
+.gccareers:not(#gccareers-x) .chip-warn{background:#fef3c7;color:#92400e}
+.gccareers:not(#gccareers-x) .stage{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--line-2);color:var(--ink-2)}
+.gccareers:not(#gccareers-x) .stage-interview,.gccareers:not(#gccareers-x) .stage-offer{background:#e0f2fe;color:#075985}
+.gccareers:not(#gccareers-x) .stage-hired{background:#dcfce7;color:var(--green-dark)}
+.gccareers:not(#gccareers-x) .stage-not_suitable,.gccareers:not(#gccareers-x) .stage-withdrawn{background:var(--grey);color:var(--muted)}
+.gccareers:not(#gccareers-x) .stars{color:#b45309;letter-spacing:1px}
+.gccareers:not(#gccareers-x) a.stat{text-decoration:none;color:var(--ink)}
+.gccareers:not(#gccareers-x) .stat-warn{border-color:#f59e0b}
+.gccareers:not(#gccareers-x) .export{margin-top:16px}
+.gccareers:not(#gccareers-x) .board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:12px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+.gccareers:not(#gccareers-x) .board-col{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:10px;min-height:120px}
+.gccareers:not(#gccareers-x) .board-col.is-target{outline:3px dashed var(--brand);outline-offset:-3px}
+.gccareers:not(#gccareers-x) .board-col h2{font-size:14px;font-weight:700;margin:2px 4px 10px;display:flex;justify-content:space-between}
+.gccareers:not(#gccareers-x) .board-col .count{color:var(--muted);font-weight:600}
+.gccareers:not(#gccareers-x) .board-cards{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.gccareers:not(#gccareers-x) .board-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:10px;margin:0;cursor:grab}
+.gccareers:not(#gccareers-x) .board-card[draggable=false]{cursor:default}
+.gccareers:not(#gccareers-x) .card-move{display:flex;gap:6px;margin-top:8px}
+.gccareers:not(#gccareers-x) .card-move select{min-height:44px;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:var(--radius-sm)}
+.gccareers:not(#gccareers-x) .app-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:16px;align-items:start}
+.gccareers:not(#gccareers-x) .app-main,.gccareers:not(#gccareers-x) .app-side{display:flex;flex-direction:column;gap:16px}
+@media (max-width:900px){.gccareers:not(#gccareers-x) .app-grid{grid-template-columns:1fr}}
+.gccareers:not(#gccareers-x) .facts,.gccareers:not(#gccareers-x) .answers{margin:0}
+.gccareers:not(#gccareers-x) .facts dt,.gccareers:not(#gccareers-x) .answers dt{font-weight:600;margin-top:10px}
+.gccareers:not(#gccareers-x) .facts dd,.gccareers:not(#gccareers-x) .answers dd{margin:2px 0 0;overflow-wrap:anywhere}
+.gccareers:not(#gccareers-x) .note{border-top:1px solid var(--line-2);padding:10px 0}
+.gccareers:not(#gccareers-x) .note-meta{font-size:12px;color:var(--muted);margin:0}
+.gccareers:not(#gccareers-x) .inline-form{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .inline-form select{min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm)}
+.gccareers:not(#gccareers-x) .rate-form{display:flex;gap:6px;flex-wrap:wrap}
+.gccareers:not(#gccareers-x) .rate-form [aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.gccareers:not(#gccareers-x) .btn-link-danger{border-color:transparent;background:transparent;color:#b91c1c;padding:0 6px}
+.gccareers:not(#gccareers-x) .timeline{list-style:none;margin:0;padding:0}
+.gccareers:not(#gccareers-x) .timeline li{border-top:1px solid var(--line-2);padding:8px 0;margin:0}
+.gccareers:not(#gccareers-x) .timeline li:first-child{border-top:0}
+.gccareers:not(#gccareers-x) fieldset.template{max-width:720px;border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px}
+.gccareers:not(#gccareers-x) fieldset.template input,.gccareers:not(#gccareers-x) fieldset.template textarea{width:100%;font-weight:400;min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm);padding:0 12px;font:inherit;font-weight:400}
+.gccareers:not(#gccareers-x) fieldset.template textarea{padding:10px 12px}
+.gccareers:not(#gccareers-x) .field input[type=password]{min-height:44px;border:1px solid #cbd5e1;border-radius:var(--radius-sm);padding:0 12px;font:inherit}
+.gccareers-widget ul{margin:0}
+.gccareers-widget li{margin:0 0 8px}

@@ -1,0 +1,2124 @@
+# Copyright (C) 2026 Gatecraft Japan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatecraft Careers 2026.1.3.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gatecraft-careers/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T00:49:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: gatecraft-careers\n"
+
+#. Plugin Name of the plugin
+#: gatecraft-careers.php
+#: includes/elementor.php:15
+#: includes/http/admin.php:80
+#: includes/http/admin.php:82
+#: includes/http/admin.php:204
+#: includes/http/hiring.php:383
+#: templates/admin/head.php:9
+msgid "Gatecraft Careers"
+msgstr ""
+
+#. Description of the plugin
+#: gatecraft-careers.php
+msgid "A careers page and hiring workflow for your own company: post jobs, take applications with a resume, and move each one through clear stages."
+msgstr ""
+
+#. Author of the plugin
+#: gatecraft-careers.php
+msgid "Gatecraft Japan"
+msgstr ""
+
+#. Author URI of the plugin
+#: gatecraft-careers.php
+msgid "https://gatecraftjp.com/"
+msgstr ""
+
+#: includes/applications.php:33
+msgid "Received"
+msgstr ""
+
+#: includes/applications.php:33
+msgid "In review"
+msgstr ""
+
+#: includes/applications.php:34
+#: includes/workflow.php:40
+#: includes/workflow.php:289
+msgid "Interview"
+msgstr ""
+
+#: includes/applications.php:34
+#: includes/jobs.php:25
+#: templates/admin/overview.php:27
+msgid "Closed"
+msgstr ""
+
+#: includes/applications.php:35
+#: includes/workflow.php:42
+msgid "Withdrawn"
+msgstr ""
+
+#: includes/applications.php:85
+msgid "Please choose one of the options."
+msgstr ""
+
+#: includes/applications.php:88
+msgid "Please enter a number."
+msgstr ""
+
+#: includes/applications.php:92
+msgid "Please enter a full web address, starting with https://"
+msgstr ""
+
+#: includes/applications.php:97
+msgid "Please answer this question."
+msgstr ""
+
+#. translators: %s: the job title
+#: includes/applications.php:162
+#, php-format
+msgid "Application withdrawn: %s"
+msgstr ""
+
+#. translators: 1: reference code, 2: the job title
+#: includes/applications.php:164
+#, php-format
+msgid "The applicant with reference %1$s withdrew their application for \"%2$s\"."
+msgstr ""
+
+#. translators: 1: the job title, 2: the company name
+#: includes/applications.php:179
+#, php-format
+msgid ""
+"You asked to delete your application for \"%1$s\" at %2$s, with your resume and answers.\n"
+"Open this link within 24 hours and confirm. If you did not ask for this, ignore this email and nothing changes."
+msgstr ""
+
+#. translators: %s: the company name
+#: includes/applications.php:183
+#, php-format
+msgid "Confirm deleting your application at %s"
+msgstr ""
+
+#: includes/elementor-widgets.php:47
+#: includes/elementor-widgets.php:88
+#: includes/http/hiring.php:329
+#: includes/http/public.php:26
+#: includes/jobs.php:61
+#: templates/admin/board.php:18
+#: templates/admin/inbox.php:41
+#: templates/admin/inbox.php:85
+msgid "Job"
+msgstr ""
+
+#: includes/elementor-widgets.php:49
+msgid "The job of this page (for a job page template)"
+msgstr ""
+
+#: includes/elementor-widgets.php:58
+#: includes/elementor-widgets.php:64
+msgid "Job list"
+msgstr ""
+
+#: includes/elementor-widgets.php:65
+msgid "Show search and filters"
+msgstr ""
+
+#: includes/elementor-widgets.php:66
+msgid "Only this department"
+msgstr ""
+
+#: includes/elementor-widgets.php:67
+msgid "Only this location"
+msgstr ""
+
+#: includes/elementor-widgets.php:68
+msgid "Only this employment type"
+msgstr ""
+
+#: includes/elementor-widgets.php:68
+#: includes/elementor.php:41
+#: templates/public/job-list.php:30
+msgid "All"
+msgstr ""
+
+#: includes/elementor-widgets.php:82
+msgid "Job and apply form"
+msgstr ""
+
+#: includes/elementor-widgets.php:90
+msgid "Show the job title"
+msgstr ""
+
+#: includes/elementor-widgets.php:90
+msgid "Show the key facts"
+msgstr ""
+
+#: includes/elementor-widgets.php:90
+msgid "Show the description"
+msgstr ""
+
+#: includes/elementor-widgets.php:90
+msgid "Show the apply form"
+msgstr ""
+
+#: includes/elementor-widgets.php:94
+msgid "Applications are sent to the job's own page, which shows the thank-you or any mistakes to fix. One apply form per page."
+msgstr ""
+
+#: includes/elementor-widgets.php:103
+#: includes/elementor-widgets.php:136
+msgid "This widget shows the job of the page it is on. Choose a job to see it here."
+msgstr ""
+
+#: includes/elementor-widgets.php:103
+msgid "This job is no longer published."
+msgstr ""
+
+#: includes/elementor-widgets.php:113
+#: includes/elementor-widgets.php:119
+msgid "Apply button"
+msgstr ""
+
+#: includes/elementor-widgets.php:121
+msgid "Button text"
+msgstr ""
+
+#: includes/elementor-widgets.php:121
+#: includes/elementor-widgets.php:140
+msgid "Apply now"
+msgstr ""
+
+#: includes/elementor-widgets.php:123
+msgid "Alignment"
+msgstr ""
+
+#: includes/elementor-widgets.php:125
+msgid "Left"
+msgstr ""
+
+#: includes/elementor-widgets.php:125
+msgid "Center"
+msgstr ""
+
+#: includes/elementor-widgets.php:125
+msgid "Right"
+msgstr ""
+
+#: includes/elementor-widgets.php:136
+msgid "This job is not taking applications, so the button is hidden."
+msgstr ""
+
+#: includes/http/admin.php:43
+#: templates/admin/overview.php:11
+msgid "Overview"
+msgstr ""
+
+#: includes/http/admin.php:44
+#: templates/admin/board.php:13
+#: templates/admin/inbox.php:28
+msgid "Applications"
+msgstr ""
+
+#: includes/http/admin.php:45
+#: templates/admin/settings.php:8
+msgid "Settings"
+msgstr ""
+
+#: includes/http/admin.php:46
+#: templates/admin/activity.php:8
+msgid "Activity"
+msgstr ""
+
+#: includes/http/admin.php:84
+#: includes/jobs.php:62
+#: templates/admin/overview.php:8
+#: templates/admin/overview.php:20
+msgid "Add job"
+msgstr ""
+
+#: includes/http/admin.php:85
+#: includes/jobs.php:84
+msgid "Departments"
+msgstr ""
+
+#: includes/http/admin.php:86
+#: includes/jobs.php:91
+msgid "Locations"
+msgstr ""
+
+#: includes/http/admin.php:135
+msgid "Choose a logo"
+msgstr ""
+
+#: includes/http/admin.php:135
+msgid "Use this logo"
+msgstr ""
+
+#: includes/http/admin.php:137
+msgid "Moved."
+msgstr ""
+
+#: includes/http/admin.php:137
+#: includes/workflow.php:134
+msgid "That move is not allowed."
+msgstr ""
+
+#: includes/http/admin.php:207
+msgid "Database"
+msgstr ""
+
+#: includes/http/admin.php:208
+msgid "Database schema"
+msgstr ""
+
+#: includes/http/admin.php:209
+msgid "Site time zone"
+msgstr ""
+
+#: includes/http/admin.php:210
+msgid "Theme"
+msgstr ""
+
+#: includes/http/admin.php:211
+msgid "Resume encryption"
+msgstr ""
+
+#: includes/http/admin.php:211
+msgid "On"
+msgstr ""
+
+#: includes/http/admin.php:211
+msgid "Off"
+msgstr ""
+
+#: includes/http/admin.php:240
+msgid "The notification email is not a valid address. Go back and check it."
+msgstr ""
+
+#: includes/http/admin.php:261
+msgid "The accent colour must look like #1a73e8. Go back and check it."
+msgstr ""
+
+#: includes/http/admin.php:296
+msgid "Careers"
+msgstr ""
+
+#: includes/http/admin.php:315
+#: includes/http/admin.php:325
+msgid "We could not find that job."
+msgstr ""
+
+#: includes/http/admin.php:328
+msgid "The copy could not be made. Try again."
+msgstr ""
+
+#: includes/http/admin.php:349
+msgid "Settings changed"
+msgstr ""
+
+#: includes/http/admin.php:350
+msgid "First setup finished"
+msgstr ""
+
+#: includes/http/admin.php:351
+msgid "Job status changed"
+msgstr ""
+
+#: includes/http/admin.php:352
+msgid "Job copied"
+msgstr ""
+
+#: includes/http/admin.php:353
+msgid "Job closed on its close date"
+msgstr ""
+
+#: includes/http/admin.php:354
+msgid "Careers page created"
+msgstr ""
+
+#: includes/http/admin.php:355
+#: includes/workflow.php:288
+msgid "Application received"
+msgstr ""
+
+#: includes/http/admin.php:356
+msgid "Application withdrawn by the applicant"
+msgstr ""
+
+#: includes/http/admin.php:357
+msgid "Applicant asked to delete their data"
+msgstr ""
+
+#: includes/http/admin.php:358
+msgid "Application deleted"
+msgstr ""
+
+#: includes/http/admin.php:359
+msgid "Hourly application limit reached"
+msgstr ""
+
+#: includes/http/admin.php:360
+msgid "Stage changed"
+msgstr ""
+
+#: includes/http/admin.php:361
+msgid "Application reopened"
+msgstr ""
+
+#: includes/http/admin.php:362
+msgid "Rating changed"
+msgstr ""
+
+#: includes/http/admin.php:363
+msgid "Note added"
+msgstr ""
+
+#: includes/http/admin.php:364
+msgid "Note deleted"
+msgstr ""
+
+#: includes/http/admin.php:365
+msgid "Resume downloaded"
+msgstr ""
+
+#: includes/http/admin.php:366
+msgid "Applications exported"
+msgstr ""
+
+#: includes/http/hiring.php:162
+msgid "The resume could not be read. It may have been changed or the encryption key is missing."
+msgstr ""
+
+#: includes/http/hiring.php:197
+msgid "The email needs a subject and a message, or choose to move without an email."
+msgstr ""
+
+#: includes/http/hiring.php:207
+#: includes/workflow.php:150
+msgid "This application is still open."
+msgstr ""
+
+#: includes/http/hiring.php:235
+msgid "The note is empty."
+msgstr ""
+
+#: includes/http/hiring.php:247
+msgid "That note is already gone."
+msgstr ""
+
+#: includes/http/hiring.php:248
+msgid "Only the author or a Hiring manager can delete a note."
+msgstr ""
+
+#: includes/http/hiring.php:286
+msgid "Only a Hiring manager can delete applications."
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/public/status.php:57
+msgid "Reference"
+msgstr ""
+
+#: includes/http/hiring.php:329
+msgid "Name"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:46
+#: templates/public/apply.php:47
+msgid "Email"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:47
+msgid "Phone"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:110
+#: templates/admin/inbox.php:45
+#: templates/admin/inbox.php:86
+msgid "Stage"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:128
+#: templates/admin/inbox.php:50
+#: templates/admin/inbox.php:87
+msgid "Rating"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:48
+#: templates/admin/inbox.php:88
+#: templates/public/status.php:56
+msgid "Applied"
+msgstr ""
+
+#: includes/http/hiring.php:329
+#: templates/admin/application.php:68
+msgid "Answers"
+msgstr ""
+
+#: includes/http/public.php:27
+msgid "A single job, with its facts and the apply form."
+msgstr ""
+
+#. translators: %d: size limit in megabytes
+#: includes/http/public.php:92
+#: includes/http/public.php:293
+#: includes/resumes.php:83
+#, php-format
+msgid "This file is larger than %d MB. Please choose a smaller PDF."
+msgstr ""
+
+#: includes/http/public.php:93
+#: includes/resumes.php:79
+msgid "This file is not a PDF. Please choose a PDF file."
+msgstr ""
+
+#. translators: %s: a date
+#: includes/http/public.php:121
+#, php-format
+msgid "Apply by %s"
+msgstr ""
+
+#. translators: 1: lowest pay, 2: highest pay, 3: currency code with a leading space, or nothing, 4: per hour, per year...
+#: includes/http/public.php:133
+#, php-format
+msgid "%1$s to %2$s%3$s %4$s"
+msgstr ""
+
+#. translators: 1: lowest pay, 2: currency code with a leading space, or nothing, 3: per hour, per year...
+#: includes/http/public.php:135
+#, php-format
+msgid "From %1$s%2$s %3$s"
+msgstr ""
+
+#. translators: 1: highest pay, 2: currency code with a leading space, or nothing, 3: per hour, per year...
+#: includes/http/public.php:137
+#, php-format
+msgid "Up to %1$s%2$s %3$s"
+msgstr ""
+
+#. translators: %s: the company name
+#: includes/http/public.php:232
+#, php-format
+msgid "I agree that %s keeps my application and resume to consider me for this job. I can withdraw it and delete my data at any time with the private link I receive."
+msgstr ""
+
+#: includes/http/public.php:252
+msgid "This form has expired. Please reload the page and send it again."
+msgstr ""
+
+#: includes/http/public.php:256
+#: includes/http/public.php:525
+#: includes/router.php:69
+msgid "This request came from another site and was refused."
+msgstr ""
+
+#: includes/http/public.php:262
+msgid "This job no longer takes applications."
+msgstr ""
+
+#: includes/http/public.php:265
+msgid "Too many tries from your connection. Please wait an hour and try again."
+msgstr ""
+
+#: includes/http/public.php:277
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/http/public.php:278
+msgid "Please enter your email address."
+msgstr ""
+
+#: includes/http/public.php:278
+msgid "This email address does not look right. Please check it."
+msgstr ""
+
+#: includes/http/public.php:279
+msgid "Please use only digits, spaces and + ( ) - in the phone number."
+msgstr ""
+
+#: includes/http/public.php:282
+msgid "Please tick the box to agree, so we can keep your application."
+msgstr ""
+
+#: includes/http/public.php:295
+msgid "The upload did not finish. Please choose your resume again."
+msgstr ""
+
+#: includes/http/public.php:304
+msgid "Please choose your resume (PDF)."
+msgstr ""
+
+#: includes/http/public.php:320
+msgid "We are receiving a lot of applications right now. Please try again in an hour."
+msgstr ""
+
+#: includes/http/public.php:321
+msgid "This email address has sent several applications today. Please try again tomorrow."
+msgstr ""
+
+#: includes/http/public.php:326
+msgid "Applications paused for an hour"
+msgstr ""
+
+#. translators: %d: number of applications
+#: includes/http/public.php:328
+#, php-format
+msgid "Your careers page received more than %d applications in the last hour, so new ones are refused until the hour is over. This protects the site from automated sending."
+msgstr ""
+
+#: includes/http/public.php:337
+msgid "Your application could not be saved. Please try again in a few minutes."
+msgstr ""
+
+#: includes/http/public.php:343
+msgid "Your resume could not be saved. Please try again in a few minutes."
+msgstr ""
+
+#. translators: %s: the job title
+#: includes/http/public.php:370
+#, php-format
+msgid "New application: %s"
+msgstr ""
+
+#. translators: 1: the job title, 2: reference code
+#: includes/http/public.php:372
+#, php-format
+msgid "A new application arrived for \"%1$s\" (reference %2$s). Sign in to review it."
+msgstr ""
+
+#: includes/jobs.php:25
+#: templates/admin/overview.php:27
+msgid "Open"
+msgstr ""
+
+#: includes/jobs.php:25
+#: templates/admin/overview.php:27
+msgid "Paused"
+msgstr ""
+
+#: includes/jobs.php:32
+msgid "Full time"
+msgstr ""
+
+#: includes/jobs.php:32
+msgid "Part time"
+msgstr ""
+
+#: includes/jobs.php:33
+msgid "Contract"
+msgstr ""
+
+#: includes/jobs.php:33
+msgid "Temporary"
+msgstr ""
+
+#: includes/jobs.php:34
+msgid "Internship"
+msgstr ""
+
+#: includes/jobs.php:34
+msgid "Volunteer"
+msgstr ""
+
+#: includes/jobs.php:35
+msgid "Other"
+msgstr ""
+
+#: includes/jobs.php:41
+msgid "On-site"
+msgstr ""
+
+#: includes/jobs.php:41
+msgid "Hybrid"
+msgstr ""
+
+#: includes/jobs.php:41
+msgid "Remote"
+msgstr ""
+
+#: includes/jobs.php:46
+msgid "per hour"
+msgstr ""
+
+#: includes/jobs.php:46
+msgid "per day"
+msgstr ""
+
+#: includes/jobs.php:46
+msgid "per month"
+msgstr ""
+
+#: includes/jobs.php:46
+msgid "per year"
+msgstr ""
+
+#: includes/jobs.php:52
+msgid "Short answer"
+msgstr ""
+
+#: includes/jobs.php:52
+msgid "Long answer"
+msgstr ""
+
+#: includes/jobs.php:53
+msgid "Yes or no"
+msgstr ""
+
+#: includes/jobs.php:53
+msgid "Choose one"
+msgstr ""
+
+#: includes/jobs.php:54
+msgid "Number"
+msgstr ""
+
+#: includes/jobs.php:54
+msgid "Web address"
+msgstr ""
+
+#: includes/jobs.php:61
+#: includes/jobs.php:65
+#: includes/jobs.php:66
+msgid "Jobs"
+msgstr ""
+
+#: includes/jobs.php:63
+msgid "Edit job"
+msgstr ""
+
+#: includes/jobs.php:63
+msgid "New job"
+msgstr ""
+
+#: includes/jobs.php:64
+#: templates/public/job-list.php:23
+msgid "Search jobs"
+msgstr ""
+
+#: includes/jobs.php:64
+msgid "No jobs yet."
+msgstr ""
+
+#: includes/jobs.php:65
+msgid "No jobs in the trash."
+msgstr ""
+
+#: includes/jobs.php:84
+#: templates/public/job-facts.php:7
+#: templates/public/job-list.php:13
+msgid "Department"
+msgstr ""
+
+#: includes/jobs.php:85
+msgid "Add department"
+msgstr ""
+
+#: includes/jobs.php:85
+msgid "Edit department"
+msgstr ""
+
+#: includes/jobs.php:86
+msgid "Search departments"
+msgstr ""
+
+#: includes/jobs.php:86
+msgid "No departments yet."
+msgstr ""
+
+#: includes/jobs.php:91
+#: templates/public/job-facts.php:7
+#: templates/public/job-list.php:14
+msgid "Location"
+msgstr ""
+
+#: includes/jobs.php:92
+msgid "Add location"
+msgstr ""
+
+#: includes/jobs.php:92
+msgid "Edit location"
+msgstr ""
+
+#: includes/jobs.php:93
+msgid "Search locations"
+msgstr ""
+
+#: includes/jobs.php:93
+msgid "No locations yet."
+msgstr ""
+
+#: includes/jobs.php:203
+msgid "Job details"
+msgstr ""
+
+#: includes/jobs.php:204
+msgid "Hiring team"
+msgstr ""
+
+#: includes/jobs.php:205
+msgid "Questions for applicants"
+msgstr ""
+
+#: includes/jobs.php:293
+#: templates/admin/box-details.php:8
+#: templates/public/status.php:55
+msgid "Status"
+msgstr ""
+
+#: includes/jobs.php:294
+msgid "Closes"
+msgstr ""
+
+#: includes/jobs.php:302
+msgid "Draft"
+msgstr ""
+
+#: includes/jobs.php:311
+msgid "Duplicate"
+msgstr ""
+
+#. translators: %s: the job title
+#: includes/jobs.php:324
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: the job title
+#: includes/jobs.php:365
+#, php-format
+msgid "Job closed: %s"
+msgstr ""
+
+#. translators: 1: the job title, 2: the close date
+#: includes/jobs.php:368
+#, php-format
+msgid ""
+"\"%1$s\" passed its close date of %2$s and no longer takes applications.\n"
+"Applications already received stay open for your team."
+msgstr ""
+
+#: includes/resumes.php:81
+msgid "This file is empty. Please choose your resume again."
+msgstr ""
+
+#: includes/resumes.php:98
+msgid "This PDF is protected with a password. Please save it without protection and try again."
+msgstr ""
+
+#: includes/resumes.php:100
+msgid "This PDF contains interactive content. Please save it as a plain PDF and try again."
+msgstr ""
+
+#: includes/resumes.php:221
+msgid "The resume encryption key in wp-config.php is not valid, so new resumes are stored without encryption."
+msgstr ""
+
+#: includes/resumes.php:222
+msgid "Resumes are stored without encryption until an encryption key is added to wp-config.php. They are still private and have no public address."
+msgstr ""
+
+#: includes/roles.php:57
+msgid "Hiring manager"
+msgstr ""
+
+#: includes/roles.php:58
+msgid "Recruiter"
+msgstr ""
+
+#: includes/router.php:37
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/router.php:43
+msgid "This form has expired. Go back, reload the page and try again."
+msgstr ""
+
+#: includes/router.php:71
+msgid "Your account does not have access to this page."
+msgstr ""
+
+#: includes/router.php:75
+#: includes/router.php:83
+msgid "We could not find that page."
+msgstr ""
+
+#: includes/router.php:81
+msgid "That action is not allowed here."
+msgstr ""
+
+#: includes/security.php:100
+msgid "Leave this empty"
+msgstr ""
+
+#: includes/security.php:107
+msgid "Please wait a moment and send the form again."
+msgstr ""
+
+#: includes/security.php:113
+msgid "This form was open for too long. Please reload the page and send it again."
+msgstr ""
+
+#: includes/workflow.php:32
+msgid "Deleted job"
+msgstr ""
+
+#: includes/workflow.php:39
+msgid "New"
+msgstr ""
+
+#: includes/workflow.php:39
+msgid "Screening"
+msgstr ""
+
+#: includes/workflow.php:40
+msgid "Offer"
+msgstr ""
+
+#: includes/workflow.php:41
+#: includes/workflow.php:291
+msgid "Hired"
+msgstr ""
+
+#: includes/workflow.php:41
+#: includes/workflow.php:290
+msgid "Not suitable"
+msgstr ""
+
+#: includes/workflow.php:95
+msgid "We could not find that application."
+msgstr ""
+
+#: includes/workflow.php:123
+msgid "That stage does not exist."
+msgstr ""
+
+#: includes/workflow.php:124
+msgid "Only the applicant can withdraw an application."
+msgstr ""
+
+#: includes/workflow.php:125
+msgid "The application is already at that stage."
+msgstr ""
+
+#: includes/workflow.php:126
+msgid "This application is finished. A Hiring manager can reopen it."
+msgstr ""
+
+#: includes/workflow.php:129
+msgid "Move it back to an open stage first."
+msgstr ""
+
+#: includes/workflow.php:136
+msgid "An application can go back one stage at a time."
+msgstr ""
+
+#: includes/workflow.php:149
+msgid "Only a Hiring manager can reopen an application."
+msgstr ""
+
+#: includes/workflow.php:151
+msgid "Choose an open stage to reopen it in."
+msgstr ""
+
+#: includes/workflow.php:152
+msgid "Please give a reason for reopening."
+msgstr ""
+
+#: includes/workflow.php:292
+msgid "Withdrawal confirmed"
+msgstr ""
+
+#: includes/workflow.php:300
+#: includes/workflow.php:308
+msgid "Your application for {job_title} at {company_name}"
+msgstr ""
+
+#: includes/workflow.php:301
+msgid ""
+"Hello {candidate_first_name},\n"
+"\n"
+"Thank you for applying for \"{job_title}\" at {company_name}. We have your application and resume.\n"
+"\n"
+"Your reference: {reference}\n"
+"\n"
+"See where your application stands, withdraw it, or delete your data at any time with your private link:\n"
+"{status_link}\n"
+"\n"
+"Keep this link to yourself: anyone who has it can see your application status."
+msgstr ""
+
+#: includes/workflow.php:304
+msgid "Interview for {job_title} at {company_name}"
+msgstr ""
+
+#: includes/workflow.php:305
+msgid ""
+"Hello {candidate_first_name},\n"
+"\n"
+"Thank you for your application for \"{job_title}\". We would like to meet you for an interview. We will be in touch shortly to agree on a time.\n"
+"\n"
+"{company_name}"
+msgstr ""
+
+#: includes/workflow.php:309
+msgid ""
+"Hello {candidate_first_name},\n"
+"\n"
+"Thank you for your interest in \"{job_title}\" and for the time you put into your application. After careful review, we have decided not to move forward with your application for this role.\n"
+"\n"
+"We wish you all the best.\n"
+"\n"
+"{company_name}"
+msgstr ""
+
+#: includes/workflow.php:312
+msgid "Welcome to {company_name}"
+msgstr ""
+
+#: includes/workflow.php:313
+msgid ""
+"Hello {candidate_first_name},\n"
+"\n"
+"We are delighted to confirm that you are joining us as \"{job_title}\". We will be in touch with the next steps.\n"
+"\n"
+"{company_name}"
+msgstr ""
+
+#: includes/workflow.php:316
+msgid "Your application for {job_title} is withdrawn"
+msgstr ""
+
+#: includes/workflow.php:317
+msgid ""
+"Hello {candidate_first_name},\n"
+"\n"
+"Your application for \"{job_title}\" at {company_name} is withdrawn, as you asked. We will not consider it further.\n"
+"\n"
+"You can delete your data at any time with your private link.\n"
+"\n"
+"{company_name}"
+msgstr ""
+
+#: includes/workflow.php:360
+msgid "A new application arrives"
+msgstr ""
+
+#: includes/workflow.php:361
+msgid "An applicant withdraws"
+msgstr ""
+
+#: includes/workflow.php:362
+msgid "A job closes in 3 days"
+msgstr ""
+
+#. translators: %s: the job title
+#: includes/workflow.php:399
+#, php-format
+msgid "Closing in 3 days: %s"
+msgstr ""
+
+#. translators: 1: the job title, 2: the close date
+#: includes/workflow.php:401
+#, php-format
+msgid "\"%1$s\" stops taking applications on %2$s. Open applications stay open after that."
+msgstr ""
+
+#: templates/admin/activity.php:8
+msgid "Every change, download, export and deletion, with who did it and when."
+msgstr ""
+
+#: templates/admin/activity.php:11
+msgid "Nothing recorded yet"
+msgstr ""
+
+#: templates/admin/activity.php:12
+msgid "Changes to settings appear here first."
+msgstr ""
+
+#: templates/admin/activity.php:18
+msgid "When"
+msgstr ""
+
+#: templates/admin/activity.php:19
+msgid "Who"
+msgstr ""
+
+#: templates/admin/activity.php:20
+msgid "What"
+msgstr ""
+
+#: templates/admin/activity.php:21
+msgid "Address"
+msgstr ""
+
+#: templates/admin/activity.php:27
+#: templates/admin/application.php:14
+msgid "System"
+msgstr ""
+
+#: templates/admin/activity.php:37
+msgid "Newer"
+msgstr ""
+
+#: templates/admin/activity.php:38
+msgid "Older"
+msgstr ""
+
+#: templates/admin/application.php:16
+msgid "Stage changed."
+msgstr ""
+
+#: templates/admin/application.php:16
+msgid "Application reopened."
+msgstr ""
+
+#: templates/admin/application.php:16
+msgid "Rating saved."
+msgstr ""
+
+#: templates/admin/application.php:17
+msgid "Note added."
+msgstr ""
+
+#: templates/admin/application.php:17
+msgid "Note deleted."
+msgstr ""
+
+#: templates/admin/application.php:20
+msgid "Sent"
+msgstr ""
+
+#: templates/admin/application.php:20
+msgid "Waiting to send"
+msgstr ""
+
+#: templates/admin/application.php:20
+msgid "Not sent (skipped)"
+msgstr ""
+
+#: templates/admin/application.php:21
+msgid "Cancelled"
+msgstr ""
+
+#: templates/admin/application.php:21
+msgid "Could not be sent"
+msgstr ""
+
+#. translators: 1: the job title, 2: reference code
+#: templates/admin/application.php:29
+#, php-format
+msgid "%1$s, reference %2$s"
+msgstr ""
+
+#: templates/admin/application.php:31
+msgid "Previous"
+msgstr ""
+
+#: templates/admin/application.php:32
+msgid "Next"
+msgstr ""
+
+#: templates/admin/application.php:33
+msgid "All applications"
+msgstr ""
+
+#: templates/admin/application.php:44
+msgid "Contact"
+msgstr ""
+
+#: templates/admin/application.php:51
+msgid "This email address applied to this job before."
+msgstr ""
+
+#: templates/admin/application.php:51
+msgid "See the first application"
+msgstr ""
+
+#: templates/admin/application.php:55
+#: templates/public/apply.php:57
+msgid "Resume"
+msgstr ""
+
+#: templates/admin/application.php:59
+msgid "Download resume"
+msgstr ""
+
+#: templates/admin/application.php:62
+msgid "The file downloads to your computer and is never shown on this site. Every download is logged."
+msgstr ""
+
+#: templates/admin/application.php:64
+msgid "No resume on file."
+msgstr ""
+
+#: templates/admin/application.php:70
+msgid "This job asked no questions."
+msgstr ""
+
+#: templates/admin/application.php:76
+msgid "No answer"
+msgstr ""
+
+#: templates/admin/application.php:77
+#: templates/admin/box-questions.php:33
+#: templates/public/apply.php:74
+msgid "Yes"
+msgstr ""
+
+#: templates/admin/application.php:77
+#: templates/admin/box-questions.php:34
+#: templates/public/apply.php:74
+msgid "No"
+msgstr ""
+
+#: templates/admin/application.php:86
+msgid "Notes for the team"
+msgstr ""
+
+#: templates/admin/application.php:87
+msgid "Only people who can see this application read these. The applicant never does."
+msgstr ""
+
+#: templates/admin/application.php:96
+msgid "Delete note"
+msgstr ""
+
+#: templates/admin/application.php:103
+msgid "Add a note"
+msgstr ""
+
+#: templates/admin/application.php:104
+msgid "Save note"
+msgstr ""
+
+#: templates/admin/application.php:112
+#: templates/admin/board.php:39
+#: templates/admin/inbox.php:96
+msgid "Screen-out answer: review"
+msgstr ""
+
+#: templates/admin/application.php:113
+msgid "A screen-out answer filed this as Not suitable. Nobody is rejected unseen: confirm Not suitable, or move it to an open stage."
+msgstr ""
+
+#: templates/admin/application.php:114
+msgid "The Not suitable email has not gone out yet. Moving it back to an open stage cancels the email."
+msgstr ""
+
+#: templates/admin/application.php:118
+#: templates/admin/application.php:120
+#: templates/admin/board.php:47
+msgid "Move to"
+msgstr ""
+
+#: templates/admin/application.php:123
+msgid "This application is finished."
+msgstr ""
+
+#: templates/admin/application.php:124
+#: templates/admin/reopen.php:21
+msgid "Reopen"
+msgstr ""
+
+#. translators: %d: number of stars
+#: templates/admin/application.php:133
+#, php-format
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/application.php:135
+#: templates/admin/inbox.php:57
+msgid "Clear"
+msgstr ""
+
+#: templates/admin/application.php:139
+msgid "Emails to the applicant"
+msgstr ""
+
+#: templates/admin/application.php:140
+msgid "None yet."
+msgstr ""
+
+#: templates/admin/application.php:152
+msgid "History"
+msgstr ""
+
+#: templates/admin/board.php:13
+msgid "Drag a card to its next stage, or use Move to on the card."
+msgstr ""
+
+#: templates/admin/board.php:19
+#: templates/admin/inbox.php:42
+msgid "All jobs"
+msgstr ""
+
+#: templates/admin/board.php:23
+#: templates/admin/inbox.php:57
+msgid "Show"
+msgstr ""
+
+#. translators: %d: number of cards
+#: templates/admin/board.php:26
+#, php-format
+msgid "The board shows the oldest %d applications. Choose a job, or use the list, to see the rest."
+msgstr ""
+
+#. translators: %s: applicant name
+#: templates/admin/board.php:43
+#, php-format
+msgid "Move %s to"
+msgstr ""
+
+#: templates/admin/box-details.php:8
+msgid "Paused and Closed jobs take no applications."
+msgstr ""
+
+#: templates/admin/box-details.php:9
+#: templates/public/job-facts.php:7
+#: templates/public/job-list.php:15
+msgid "Employment type"
+msgstr ""
+
+#: templates/admin/box-details.php:10
+#: templates/public/job-facts.php:7
+#: templates/public/job-list.php:16
+msgid "Workplace"
+msgstr ""
+
+#: templates/admin/box-details.php:26
+msgid "Salary (optional)"
+msgstr ""
+
+#: templates/admin/box-details.php:28
+msgid "From"
+msgstr ""
+
+#: templates/admin/box-details.php:29
+#: templates/admin/move.php:22
+msgid "To"
+msgstr ""
+
+#: templates/admin/box-details.php:32
+msgid "Currency"
+msgstr ""
+
+#: templates/admin/box-details.php:33
+msgid "Paid"
+msgstr ""
+
+#: templates/admin/box-details.php:39
+msgid "Whole numbers and a three-letter currency code. Leave empty to hide the salary."
+msgstr ""
+
+#: templates/admin/box-details.php:42
+msgid "Close date (optional)"
+msgstr ""
+
+#: templates/admin/box-details.php:44
+msgid "The job closes by itself after this day, and the hiring team gets an email."
+msgstr ""
+
+#: templates/admin/box-questions.php:13
+msgid "Question"
+msgstr ""
+
+#: templates/admin/box-questions.php:17
+msgid "Answer type"
+msgstr ""
+
+#: templates/admin/box-questions.php:26
+msgid "Choices, one per line (at least two)"
+msgstr ""
+
+#: templates/admin/box-questions.php:30
+msgid "Screen out applicants who answer"
+msgstr ""
+
+#: templates/admin/box-questions.php:32
+msgid "Nobody"
+msgstr ""
+
+#: templates/admin/box-questions.php:38
+msgid "Required"
+msgstr ""
+
+#: templates/admin/box-questions.php:39
+msgid "Move up"
+msgstr ""
+
+#: templates/admin/box-questions.php:40
+#: templates/admin/company-fields.php:20
+#: templates/public/apply.php:64
+msgid "Remove"
+msgstr ""
+
+#: templates/admin/box-questions.php:49
+msgid "Name, email and resume are always asked. Add up to 20 more questions here."
+msgstr ""
+
+#: templates/admin/box-questions.php:54
+msgid "Add question"
+msgstr ""
+
+#: templates/admin/box-team.php:10
+msgid "Nobody can be added yet. Give a user the Recruiter or Hiring manager role first."
+msgstr ""
+
+#: templates/admin/box-team.php:12
+msgid "Who reviews applications for this job and gets its emails."
+msgstr ""
+
+#: templates/admin/company-fields.php:9
+msgid "Company name"
+msgstr ""
+
+#: templates/admin/company-fields.php:11
+msgid "Shown on your job pages and in search results. Leave empty to use the site name."
+msgstr ""
+
+#: templates/admin/company-fields.php:15
+msgid "Logo"
+msgstr ""
+
+#: templates/admin/company-fields.php:19
+msgid "Choose logo"
+msgstr ""
+
+#: templates/admin/company-fields.php:27
+msgid "Email for new applications"
+msgstr ""
+
+#: templates/admin/company-fields.php:29
+msgid "Used when a job has no hiring team. Leave empty to use the site admin email. Emails carry only a link, never answers or resumes."
+msgstr ""
+
+#: templates/admin/confirm.php:8
+msgid "Sign in again to continue"
+msgstr ""
+
+#: templates/admin/confirm.php:8
+msgid "Exporting and deleting applications touch personal data, so WordPress asks for your password once more. After that you can export and delete for 15 minutes."
+msgstr ""
+
+#: templates/admin/confirm.php:10
+msgid "You will come back to this list after signing in."
+msgstr ""
+
+#: templates/admin/confirm.php:12
+#: templates/admin/duplicate.php:13
+#: templates/admin/move.php:27
+#: templates/admin/move.php:33
+#: templates/admin/reopen.php:20
+#: templates/admin/settings.php:67
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/confirm.php:13
+#: templates/admin/inbox.php:33
+msgid "Sign in again"
+msgstr ""
+
+#: templates/admin/duplicate.php:8
+msgid "Copy this job"
+msgstr ""
+
+#: templates/admin/duplicate.php:8
+msgid "The copy is a draft with the same text, details, hiring team and questions. The close date is left empty."
+msgstr ""
+
+#: templates/admin/duplicate.php:14
+msgid "Make a copy"
+msgstr ""
+
+#: templates/admin/head.php:9
+msgid "Version"
+msgstr ""
+
+#: templates/admin/inbox-nav.php:7
+msgid "Views"
+msgstr ""
+
+#: templates/admin/inbox-nav.php:8
+msgid "List"
+msgstr ""
+
+#: templates/admin/inbox-nav.php:9
+msgid "Board"
+msgstr ""
+
+#: templates/admin/inbox-nav.php:10
+#: templates/admin/notifications.php:8
+msgid "My notifications"
+msgstr ""
+
+#. translators: %d: number of applications
+#: templates/admin/inbox.php:20
+#, php-format
+msgid "Applications moved: %d."
+msgstr ""
+
+#. translators: %d: number of applications
+#: templates/admin/inbox.php:22
+#, php-format
+msgid "Applications moved to Not suitable: %d. Their emails go out as set in Settings."
+msgstr ""
+
+#. translators: %d: number of applications
+#: templates/admin/inbox.php:24
+#, php-format
+msgid "Applications deleted, with their resumes: %d."
+msgstr ""
+
+#: templates/admin/inbox.php:28
+msgid "Everyone who applied to the jobs you work on. Open one to read it and move it on."
+msgstr ""
+
+#: templates/admin/inbox.php:33
+msgid "Please sign in again first, then choose the action again."
+msgstr ""
+
+#: templates/admin/inbox.php:35
+msgid "Nothing changed. Choose some applications and an action."
+msgstr ""
+
+#: templates/admin/inbox.php:46
+msgid "All stages"
+msgstr ""
+
+#. translators: %d: number of days
+#: templates/admin/inbox.php:47
+#: templates/admin/overview.php:34
+#, php-format
+msgid "Waiting in New over %d days"
+msgstr ""
+
+#: templates/admin/inbox.php:51
+msgid "Any"
+msgstr ""
+
+#. translators: %d: number of stars
+#: templates/admin/inbox.php:52
+#, php-format
+msgid "%d star or more"
+msgid_plural "%d stars or more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/inbox.php:54
+msgid "Applied from"
+msgstr ""
+
+#: templates/admin/inbox.php:55
+msgid "Applied until"
+msgstr ""
+
+#: templates/admin/inbox.php:62
+msgid "No applications match"
+msgstr ""
+
+#: templates/admin/inbox.php:62
+msgid "No applications yet"
+msgstr ""
+
+#: templates/admin/inbox.php:63
+msgid "Try fewer filters."
+msgstr ""
+
+#: templates/admin/inbox.php:63
+msgid "Applications to the jobs you work on appear here as they arrive."
+msgstr ""
+
+#: templates/admin/inbox.php:70
+msgid "Action for the chosen applications"
+msgstr ""
+
+#: templates/admin/inbox.php:72
+msgid "With the chosen applications..."
+msgstr ""
+
+#. translators: %s: stage name
+#: templates/admin/inbox.php:73
+#, php-format
+msgid "Move to %s, without emails"
+msgstr ""
+
+#. translators: %s: stage name
+#: templates/admin/inbox.php:74
+msgid "Not suitable, with the Not suitable email"
+msgstr ""
+
+#: templates/admin/inbox.php:75
+msgid "Delete, with resumes (asks you to sign in again)"
+msgstr ""
+
+#: templates/admin/inbox.php:77
+msgid "Apply"
+msgstr ""
+
+#. translators: %d: number of applications
+#: templates/admin/inbox.php:78
+#, php-format
+msgid "%d application"
+msgid_plural "%d applications"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/inbox.php:83
+msgid "Choose all on this page"
+msgstr ""
+
+#: templates/admin/inbox.php:84
+msgid "Applicant"
+msgstr ""
+
+#. translators: %s: applicant name
+#: templates/admin/inbox.php:93
+#, php-format
+msgid "Choose %s"
+msgstr ""
+
+#: templates/admin/inbox.php:97
+msgid "Applied before"
+msgstr ""
+
+#. translators: %d: number of days
+#: templates/admin/inbox.php:98
+#, php-format
+msgid "Waiting over %d days"
+msgstr ""
+
+#: templates/admin/inbox.php:111
+msgid "Previous page"
+msgstr ""
+
+#: templates/admin/inbox.php:112
+msgid "Next page"
+msgstr ""
+
+#: templates/admin/inbox.php:117
+msgid "Export"
+msgstr ""
+
+#: templates/admin/inbox.php:118
+msgid "A CSV file of the applications shown by the filters above, with their answers. Resumes are never included. Every export is logged."
+msgstr ""
+
+#: templates/admin/inbox.php:124
+msgid "Download CSV"
+msgstr ""
+
+#: templates/admin/inbox.php:127
+msgid "Sign in again to export"
+msgstr ""
+
+#: templates/admin/location-fields.php:7
+msgid "City"
+msgstr ""
+
+#: templates/admin/location-fields.php:8
+msgid "State or prefecture"
+msgstr ""
+
+#: templates/admin/location-fields.php:9
+msgid "Country code"
+msgstr ""
+
+#: templates/admin/location-fields.php:9
+msgid "Two letters, for example JP or US. Search engines use it for job listings."
+msgstr ""
+
+#. translators: 1: applicant name, 2: stage name
+#: templates/admin/move.php:15
+#, php-format
+msgid "Move %1$s to %2$s"
+msgstr ""
+
+#: templates/admin/move.php:16
+msgid "Check the email to the applicant. Change it if you like, or move without sending it."
+msgstr ""
+
+#: templates/admin/move.php:16
+msgid "Confirm the move. No email goes to the applicant for this stage."
+msgstr ""
+
+#: templates/admin/move.php:23
+#: templates/admin/settings.php:48
+msgid "Subject"
+msgstr ""
+
+#: templates/admin/move.php:24
+#: templates/admin/settings.php:49
+msgid "Message"
+msgstr ""
+
+#: templates/admin/move.php:25
+msgid "This email waits 24 hours before it goes out, so a mistaken move can be undone. Change this in Settings."
+msgstr ""
+
+#: templates/admin/move.php:28
+msgid "Move without email"
+msgstr ""
+
+#: templates/admin/move.php:29
+msgid "Move and send in 24 hours"
+msgstr ""
+
+#: templates/admin/move.php:29
+msgid "Move and send"
+msgstr ""
+
+#: templates/admin/move.php:34
+msgid "Move"
+msgstr ""
+
+#: templates/admin/notifications.php:8
+msgid "Emails you get about the jobs where you are on the hiring team. They carry a link, never answers or resumes."
+msgstr ""
+
+#: templates/admin/notifications.php:9
+msgid "Your choices are saved."
+msgstr ""
+
+#: templates/admin/notifications.php:12
+msgid "Email me when"
+msgstr ""
+
+#: templates/admin/notifications.php:17
+msgid "Save"
+msgstr ""
+
+#: templates/admin/overview.php:11
+msgid "Your open jobs and the applications waiting for your team."
+msgstr ""
+
+#: templates/admin/overview.php:13
+msgid "Setup saved. You can change it any time in Settings."
+msgstr ""
+
+#: templates/admin/overview.php:17
+msgid "No jobs yet"
+msgstr ""
+
+#: templates/admin/overview.php:19
+msgid "Write your first job. It stays a draft until you publish it."
+msgstr ""
+
+#: templates/admin/overview.php:22
+msgid "A hiring manager will add jobs here. You will see their applications once you are on a hiring team."
+msgstr ""
+
+#: templates/admin/overview.php:27
+msgid "Drafts"
+msgstr ""
+
+#: templates/admin/overview.php:32
+msgid "Applications in New"
+msgstr ""
+
+#: templates/admin/overview.php:33
+msgid "Arrived this week"
+msgstr ""
+
+#: templates/admin/overview.php:37
+msgid "Closing in the next 7 days"
+msgstr ""
+
+#: templates/admin/overview.php:39
+msgid "No open job closes this week."
+msgstr ""
+
+#. translators: %s: applicant name
+#: templates/admin/reopen.php:11
+#, php-format
+msgid "Reopen the application of %s"
+msgstr ""
+
+#: templates/admin/reopen.php:12
+msgid "A finished application goes back to an open stage. The reason is kept in its history. No email goes to the applicant."
+msgstr ""
+
+#: templates/admin/reopen.php:16
+msgid "Reopen in"
+msgstr ""
+
+#: templates/admin/reopen.php:18
+msgid "Reason (required)"
+msgstr ""
+
+#: templates/admin/settings.php:8
+msgid "Your company details, who hears about new applications, and what happens to your data."
+msgstr ""
+
+#: templates/admin/settings.php:10
+msgid "Settings saved."
+msgstr ""
+
+#: templates/admin/settings.php:16
+msgid "Careers page"
+msgstr ""
+
+#: templates/admin/settings.php:17
+msgid "None"
+msgstr ""
+
+#: templates/admin/settings.php:18
+msgid "The page with the Job list block. Job pages link back to it."
+msgstr ""
+
+#: templates/admin/settings.php:21
+msgid "Consent text on the apply form"
+msgstr ""
+
+#: templates/admin/settings.php:23
+msgid "Leave empty for the text shown. Applicants must tick it, and the exact wording is kept with each application. Have your legal advisor check it. The link under it goes to the privacy policy page set in Settings, Privacy."
+msgstr ""
+
+#: templates/admin/settings.php:26
+msgid "Largest resume"
+msgstr ""
+
+#. translators: %d: megabytes
+#: templates/admin/settings.php:29
+#, php-format
+msgid "%d MB"
+msgstr ""
+
+#: templates/admin/settings.php:34
+msgid "Accent colour"
+msgstr ""
+
+#: templates/admin/settings.php:36
+msgid "Buttons and links on your job pages. A hex colour such as #1a73e8. Leave empty for black."
+msgstr ""
+
+#: templates/admin/settings.php:39
+msgid "Delete all data when the plugin is deleted"
+msgstr ""
+
+#: templates/admin/settings.php:40
+msgid "Off: jobs, applications and resumes stay if you delete the plugin. On: they are removed for good."
+msgstr ""
+
+#: templates/admin/settings.php:43
+msgid "Emails to applicants"
+msgstr ""
+
+#: templates/admin/settings.php:44
+msgid "Plain text. Placeholders: {candidate_first_name}, {candidate_name}, {job_title}, {company_name}, {reference}. The Application received email also has {status_link}, the private link; it is added at the end if you leave it out. Interview, Not suitable and Hired emails are shown to your team before they are sent. Leave a field empty for the wording shown."
+msgstr ""
+
+#: templates/admin/settings.php:53
+msgid "Wait 24 hours before sending Not suitable emails"
+msgstr ""
+
+#: templates/admin/settings.php:54
+msgid "Gives your team a day to undo a mistaken move before the applicant hears anything."
+msgstr ""
+
+#: templates/admin/settings.php:58
+msgid "System information"
+msgstr ""
+
+#: templates/admin/settings.php:59
+msgid "Include this when you ask for help."
+msgstr ""
+
+#: templates/admin/settings.php:68
+msgid "Save settings"
+msgstr ""
+
+#: templates/admin/setup.php:8
+msgid "Set up your careers page"
+msgstr ""
+
+#: templates/admin/setup.php:8
+msgid "Three details and you are ready to post your first job. You can change all of them later in Settings."
+msgstr ""
+
+#: templates/admin/setup.php:14
+msgid "Create a Careers page that lists your open jobs"
+msgstr ""
+
+#: templates/admin/setup.php:15
+msgid "You can also add the Job list block, or the [gccareers_jobs] shortcode, to any page yourself."
+msgstr ""
+
+#: templates/admin/setup.php:19
+msgid "Skip for now"
+msgstr ""
+
+#: templates/admin/setup.php:20
+msgid "Save and continue"
+msgstr ""
+
+#. translators: %d: number of stars
+#: templates/admin/stars.php:6
+#, php-format
+msgid "%d of 5 stars"
+msgstr ""
+
+#. translators: %s: number of jobs
+#: templates/admin/widget.php:9
+#, php-format
+msgid "%s open job"
+msgid_plural "%s open jobs"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of applications
+#: templates/admin/widget.php:11
+#, php-format
+msgid "%s new application this week"
+msgid_plural "%s new applications this week"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of applications, 2: number of days
+#: templates/admin/widget.php:12
+#, php-format
+msgid "%1$s waiting in New over %2$d days"
+msgid_plural "%1$s waiting in New over %2$d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/public/apply.php:18
+msgid "Thank you, your application is in"
+msgstr ""
+
+#. translators: %s: reference code
+#: templates/public/apply.php:19
+#, php-format
+msgid "Your reference is %s."
+msgstr ""
+
+#. translators: %s: reference code
+#: templates/public/apply.php:20
+msgid "We sent you an email with a private link. Use it to see where your application stands, to withdraw it, or to delete your data."
+msgstr ""
+
+#: templates/public/apply.php:21
+#: templates/public/apply.php:27
+msgid "See all jobs"
+msgstr ""
+
+#: templates/public/apply.php:25
+msgid "Applications are paused"
+msgstr ""
+
+#: templates/public/apply.php:25
+msgid "This job is closed"
+msgstr ""
+
+#: templates/public/apply.php:26
+msgid "This job is not taking applications right now. Please check back soon."
+msgstr ""
+
+#: templates/public/apply.php:26
+msgid "This job no longer takes applications. Thank you for your interest."
+msgstr ""
+
+#: templates/public/apply.php:30
+msgid "Apply for this job"
+msgstr ""
+
+#: templates/public/apply.php:31
+msgid "Fields marked * are required. No account needed."
+msgstr ""
+
+#: templates/public/apply.php:35
+msgid "Please check the fields marked below. Everything else you entered is kept."
+msgstr ""
+
+#: templates/public/apply.php:42
+msgid "Full name"
+msgstr ""
+
+#: templates/public/apply.php:52
+msgid "Phone (optional)"
+msgstr ""
+
+#. translators: %s: file name
+#: templates/public/apply.php:60
+#, php-format
+msgid "Your resume %s is kept. Choose another file only to replace it."
+msgstr ""
+
+#. translators: %d: size limit in megabytes
+#: templates/public/apply.php:62
+#, php-format
+msgid "PDF only, up to %d MB."
+msgstr ""
+
+#: templates/public/apply.php:96
+msgid "How we handle your data"
+msgstr ""
+
+#: templates/public/apply.php:99
+msgid "Send application"
+msgstr ""
+
+#: templates/public/job-facts.php:7
+msgid "Pay"
+msgstr ""
+
+#: templates/public/job-facts.php:7
+msgid "Closing date"
+msgstr ""
+
+#: templates/public/job-list.php:38
+msgid "Show jobs"
+msgstr ""
+
+#: templates/public/job-list.php:39
+msgid "Clear filters"
+msgstr ""
+
+#: templates/public/job-list.php:44
+msgid "No jobs match these filters."
+msgstr ""
+
+#: templates/public/job-list.php:44
+msgid "There are no open jobs right now. Please check back soon."
+msgstr ""
+
+#: templates/public/job-list.php:55
+msgid "Applications paused"
+msgstr ""
+
+#: templates/public/job-list.php:59
+msgid "Open until filled"
+msgstr ""
+
+#: templates/public/job-list.php:60
+msgid "View job"
+msgstr ""
+
+#: templates/public/job-list.php:66
+msgid "More jobs"
+msgstr ""
+
+#. translators: %s: the company name
+#: templates/public/status.php:31
+#, php-format
+msgid "Your application at %s"
+msgstr ""
+
+#: templates/public/status.php:40
+msgid "This delete link has expired"
+msgstr ""
+
+#: templates/public/status.php:40
+msgid "This link no longer works"
+msgstr ""
+
+#: templates/public/status.php:41
+msgid "Delete links work for 24 hours. Open your status link again to ask for a new one."
+msgstr ""
+
+#: templates/public/status.php:41
+msgid "Open the private link from your confirmation email again. If the application was deleted, the link stops working."
+msgstr ""
+
+#: templates/public/status.php:43
+msgid "Your data is deleted"
+msgstr ""
+
+#: templates/public/status.php:44
+msgid "Your application, answers and resume are gone for good. We kept only a note that a deletion happened."
+msgstr ""
+
+#: templates/public/status.php:46
+msgid "Delete your application?"
+msgstr ""
+
+#. translators: %s: the job title
+#: templates/public/status.php:47
+#, php-format
+msgid "This deletes your application for \"%s\", with your answers and resume, for good. It cannot be undone."
+msgstr ""
+
+#. translators: %s: the job title
+#: templates/public/status.php:48
+msgid "Delete everything"
+msgstr ""
+
+#: templates/public/status.php:51
+msgid "Your application is withdrawn. The hiring team has been told."
+msgstr ""
+
+#: templates/public/status.php:51
+msgid "We sent you an email. Open the link in it within 24 hours to confirm deleting your data."
+msgstr ""
+
+#: templates/public/status.php:51
+msgid "The delete link had expired, so nothing was deleted."
+msgstr ""
+
+#: templates/public/status.php:60
+msgid "Withdraw your application?"
+msgstr ""
+
+#: templates/public/status.php:61
+msgid "The hiring team will stop considering it. Your data stays until it is deleted on schedule, or until you delete it below."
+msgstr ""
+
+#: templates/public/status.php:63
+#: templates/public/status.php:69
+msgid "Withdraw application"
+msgstr ""
+
+#: templates/public/status.php:64
+msgid "Keep my application"
+msgstr ""
+
+#: templates/public/status.php:67
+msgid "We will email you when something changes. This page shows the latest state at any time."
+msgstr ""
+
+#: templates/public/status.php:70
+msgid "Delete my data"
+msgstr ""
+
+#: templates/public/status.php:72
+msgid "Delete my data sends a confirmation link to the email address you applied with."
+msgstr ""
+
+#: blocks/job-list/block.json
+msgctxt "block title"
+msgid "Job list"
+msgstr ""
+
+#: blocks/job-list/block.json
+msgctxt "block description"
+msgid "Your open jobs, with filters and a search. From Gatecraft Careers."
+msgstr ""
+
+#: blocks/job-list/block.json
+msgctxt "block keyword"
+msgid "jobs"
+msgstr ""
+
+#: blocks/job-list/block.json
+msgctxt "block keyword"
+msgid "careers"
+msgstr ""
+
+#: blocks/job-list/block.json
+msgctxt "block keyword"
+msgid "hiring"
+msgstr ""

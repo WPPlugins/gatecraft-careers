@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "gatecraft-careers/job-list",
+	"version": "2026.1.3.4",
+	"title": "Job list",
+	"category": "widgets",
+	"icon": "id-alt",
+	"description": "Your open jobs, with filters and a search. From Gatecraft Careers.",
+	"keywords": ["jobs", "careers", "hiring"],
+	"textdomain": "gatecraft-careers",
+	"supports": { "html": false, "multiple": false, "align": ["wide", "full"] },
+	"editorScript": "file:./editor.js"
+}
